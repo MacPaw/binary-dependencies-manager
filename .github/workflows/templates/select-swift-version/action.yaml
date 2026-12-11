@@ -25,6 +25,6 @@ runs:
     # Author is focused on new action version: https://github.com/swift-actions/setup-swift/pull/710
     # - name: Setup Swift (Linux)
     #   if: ${{ inputs.swift-version != '' && runner.os == 'Linux' }}
-    #   uses: swift-actions/setup-swift@v2
+    #   uses: swift-actions/setup-swift@7ca6abe6b3b0e8b5421b88be48feee39cbf52c6a # v2.4.0
     #   with:
     #     swift-version: ${{ matrix.swift-version }}
